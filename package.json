@@ -1,0 +1,13 @@
+{
+  "name": "keel-ai-meeting-agent-case-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Keel Studio portfolio case study for a governed AI meeting-to-execution workflow.",
+  "scripts": {
+    "render:visuals": "node visuals/render.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}
+

@@ -1,0 +1,37 @@
+{
+  "portfolio_label": "Sanitized Client Workflow",
+  "source_meeting": "Northstar Civic Labs — Executive Reporting Kickoff",
+  "approval": {
+    "processing_status": "Reviewed",
+    "task_creation_approved": true,
+    "approved_by": "Synthetic Reviewer",
+    "approved_at": "2026-07-15T14:00:00-04:00"
+  },
+  "tasks": [
+    {
+      "title": "Draft Northstar executive update template",
+      "description": "Prepare a one-page draft covering launch objectives, material risks, decisions required, and next-week priorities. Use existing data and exclude individual performance.",
+      "owner": "Michael Chen",
+      "due_date": "2026-07-20",
+      "status": "Not started",
+      "company": "Northstar Civic Labs",
+      "project": "Project Meridian",
+      "meeting": "Northstar Civic Labs — Executive Reporting Kickoff",
+      "source_commitment_id": "internal-commitment-01",
+      "human_approved": true
+    },
+    {
+      "title": "Schedule Northstar template review with Elena Park",
+      "description": "Arrange a 30-minute review after the first template draft is ready.",
+      "owner": "Michael Chen",
+      "due_date": "2026-07-21",
+      "status": "Not started",
+      "company": "Northstar Civic Labs",
+      "project": "Project Meridian",
+      "meeting": "Northstar Civic Labs — Executive Reporting Kickoff",
+      "source_commitment_id": "internal-commitment-02",
+      "human_approved": true
+    }
+  ]
+}
+

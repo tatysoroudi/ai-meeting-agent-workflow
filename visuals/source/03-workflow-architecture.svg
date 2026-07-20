@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <rect width="1600" height="1200" fill="#171816"/>
+  <text x="90" y="92" fill="#EEE9DF" font-family="Arial, sans-serif" font-size="22" letter-spacing="4">KEEL STUDIO  /  WORKFLOW ARCHITECTURE</text>
+  <text x="90" y="200" fill="#EEE9DF" font-family="Georgia, serif" font-size="82">One path. Explicit gates.</text>
+  <text x="94" y="255" fill="#A8AAA3" font-family="Arial, sans-serif" font-size="22">AI prepares the work. A person authorizes execution.</text>
+  <g transform="translate(70 400)" font-family="Arial, sans-serif">
+    <g><rect width="205" height="240" fill="#EEE9DF"/><text x="24" y="42" fill="#575A55" font-size="15" letter-spacing="2">01 / INPUT</text><text x="24" y="88" fill="#171816" font-size="24">Transcript</text><text x="24" y="120" fill="#171816" font-size="24">or notes</text><line x1="24" y1="148" x2="181" y2="148" stroke="#B8B0A5"/><text x="24" y="178" fill="#575A55" font-size="16">Source + metadata</text><text x="24" y="207" fill="#575A55" font-size="16">Notion · Granola</text></g>
+    <path d="M215 120 H250" stroke="#7E9DB3" stroke-width="3"/><path d="M240 110 L252 120 L240 130" fill="none" stroke="#7E9DB3" stroke-width="3"/>
+    <g transform="translate(255)"><rect width="205" height="240" fill="#2B4B5E"/><text x="24" y="42" fill="#D4DEE4" font-size="15" letter-spacing="2">02 / AGENT</text><text x="24" y="88" fill="#FFFFFF" font-size="24">Process with</text><text x="24" y="120" fill="#FFFFFF" font-size="24">reusable skills</text><line x1="24" y1="148" x2="181" y2="148" stroke="#7E9DB3"/><text x="24" y="178" fill="#D4DEE4" font-size="16">Evidence-grounded</text><text x="24" y="207" fill="#D4DEE4" font-size="16">Bounded actions</text></g>
+    <path d="M470 120 H505" stroke="#7E9DB3" stroke-width="3"/><path d="M495 110 L507 120 L495 130" fill="none" stroke="#7E9DB3" stroke-width="3"/>
+    <g transform="translate(510)"><rect width="205" height="240" fill="#EEE9DF"/><text x="24" y="42" fill="#575A55" font-size="15" letter-spacing="2">03 / OUTPUT</text><text x="24" y="88" fill="#171816" font-size="24">Structured</text><text x="24" y="120" fill="#171816" font-size="24">draft</text><line x1="24" y1="148" x2="181" y2="148" stroke="#B8B0A5"/><text x="24" y="178" fill="#575A55" font-size="16">Decisions · owners</text><text x="24" y="207" fill="#575A55" font-size="16">Questions · tasks</text></g>
+    <path d="M725 120 H760" stroke="#C57A52" stroke-width="3"/><path d="M750 110 L762 120 L750 130" fill="none" stroke="#C57A52" stroke-width="3"/>
+    <g transform="translate(765)"><rect width="205" height="240" fill="#C57A52"/><text x="24" y="42" fill="#412C22" font-size="15" letter-spacing="2">04 / GATE</text><text x="24" y="88" fill="#171816" font-size="24">Human</text><text x="24" y="120" fill="#171816" font-size="24">review</text><line x1="24" y1="148" x2="181" y2="148" stroke="#8E5338"/><text x="24" y="178" fill="#412C22" font-size="16">Correct + confirm</text><text x="24" y="207" fill="#412C22" font-size="16">Approve selected tasks</text></g>
+    <path d="M980 120 H1015" stroke="#7E9DB3" stroke-width="3"/><path d="M1005 110 L1017 120 L1005 130" fill="none" stroke="#7E9DB3" stroke-width="3"/>
+    <g transform="translate(1020)"><rect width="205" height="240" fill="#EEE9DF"/><text x="24" y="42" fill="#575A55" font-size="15" letter-spacing="2">05 / SYSTEM</text><text x="24" y="88" fill="#171816" font-size="24">Tasks</text><text x="24" y="120" fill="#171816" font-size="24">database</text><line x1="24" y1="148" x2="181" y2="148" stroke="#B8B0A5"/><text x="24" y="178" fill="#575A55" font-size="16">Meeting · company</text><text x="24" y="207" fill="#575A55" font-size="16">Project relations</text></g>
+    <path d="M1235 120 H1270" stroke="#7E9DB3" stroke-width="3"/><path d="M1260 110 L1272 120 L1260 130" fill="none" stroke="#7E9DB3" stroke-width="3"/>
+    <g transform="translate(1275)"><rect width="205" height="240" fill="#EEE9DF"/><text x="24" y="42" fill="#575A55" font-size="15" letter-spacing="2">06 / FOLLOW-UP</text><text x="24" y="88" fill="#171816" font-size="24">Prepared,</text><text x="24" y="120" fill="#171816" font-size="24">not sent</text><line x1="24" y1="148" x2="181" y2="148" stroke="#B8B0A5"/><text x="24" y="178" fill="#575A55" font-size="16">Reviewed content</text><text x="24" y="207" fill="#575A55" font-size="16">Human sends</text></g>
+  </g>
+  <g transform="translate(90 760)" font-family="Arial, sans-serif">
+    <text y="0" fill="#A8AAA3" font-size="18" letter-spacing="3">CONTROL LAYER</text>
+    <line y1="32" x2="1420" y2="32" stroke="#575A55"/>
+    <text y="85" fill="#EEE9DF" font-size="21">Not Recorded</text><text x="230" y="85" fill="#7E9DB3" font-size="24">→</text><text x="280" y="85" fill="#EEE9DF" font-size="21">Needs Review</text><text x="500" y="85" fill="#C57A52" font-size="24">→</text><text x="550" y="85" fill="#EEE9DF" font-size="21">Reviewed</text><text x="740" y="85" fill="#C57A52" font-size="24">+</text><text x="790" y="85" fill="#EEE9DF" font-size="21">Task Creation Approved</text><text x="1100" y="85" fill="#7E9DB3" font-size="24">→</text><text x="1150" y="85" fill="#EEE9DF" font-size="21">Tasks Created</text>
+    <rect y="135" width="1420" height="132" fill="#262824"/>
+    <text x="28" y="177" fill="#C57A52" font-size="18" letter-spacing="2">HARD RULE</text>
+    <text x="28" y="218" fill="#EEE9DF" font-size="25">Only reviewed, approved, internally owned commitments become tasks.</text>
+    <text x="28" y="248" fill="#A8AAA3" font-size="17">Duplicate runs, missing relations, and partial writes stop or escalate.</text>
+  </g>
+  <text x="90" y="1120" fill="#A8AAA3" font-family="Arial, sans-serif" font-size="19">Worker = narrow triggered responsibility · Agent = AI actor using multiple skills · Workflow = the complete operating system</text>
+</svg>
+

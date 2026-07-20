@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <rect width="1600" height="1200" fill="#F1ECE2"/>
+  <text x="90" y="92" fill="#171816" font-family="Arial, sans-serif" font-size="22" letter-spacing="4">KEEL STUDIO  /  OPERATIONAL ROLE</text>
+  <text x="90" y="200" fill="#171816" font-family="Georgia, serif" font-size="84">AI Meeting Agent</text>
+  <text x="94" y="252" fill="#575A55" font-family="Arial, sans-serif" font-size="22">A defined role with context, skills, permissions, and escalation paths.</text>
+  <g transform="translate(90 330)" font-family="Arial, sans-serif">
+    <rect width="1420" height="735" fill="#171816"/>
+    <line x1="710" y1="0" x2="710" y2="735" stroke="#575A55"/>
+    <line x1="0" y1="245" x2="1420" y2="245" stroke="#575A55"/>
+    <line x1="0" y1="490" x2="1420" y2="490" stroke="#575A55"/>
+    <g transform="translate(40 36)"><text fill="#C57A52" font-size="17" letter-spacing="3">TRIGGER</text><text y="48" fill="#EEE9DF" font-size="24">Usable meeting source</text><text y="80" fill="#EEE9DF" font-size="24">+ permitted record</text><text y="125" fill="#A8AAA3" font-size="17">Not Recorded or explicit reprocess request</text></g>
+    <g transform="translate(750 36)"><text fill="#7E9DB3" font-size="17" letter-spacing="3">REQUIRED CONTEXT</text><text y="48" fill="#EEE9DF" font-size="21">Meeting · source · company · contacts</text><text y="82" fill="#EEE9DF" font-size="21">Project · existing tasks · workflow state</text><text y="125" fill="#A8AAA3" font-size="17">Missing context stays visibly missing</text></g>
+    <g transform="translate(40 282)"><text fill="#C57A52" font-size="17" letter-spacing="3">REUSABLE SKILLS</text><text y="47" fill="#EEE9DF" font-size="20">Summarize · Extract decisions</text><text y="80" fill="#EEE9DF" font-size="20">Separate commitments · Detect questions</text><text y="113" fill="#EEE9DF" font-size="20">Draft tasks · Connect context · Flag ambiguity</text><text y="156" fill="#A8AAA3" font-size="17">Prepare follow-up only from reviewed outputs</text></g>
+    <g transform="translate(750 282)"><text fill="#7E9DB3" font-size="17" letter-spacing="3">MAY TAKE</text><text y="47" fill="#EEE9DF" font-size="20">Read permitted context</text><text y="80" fill="#EEE9DF" font-size="20">Draft structured fields and task payloads</text><text y="113" fill="#EEE9DF" font-size="20">Set Needs Review + Processed At</text><text y="156" fill="#A8AAA3" font-size="17">Execution passes to a restricted worker</text></g>
+    <g transform="translate(40 527)"><text fill="#C57A52" font-size="17" letter-spacing="3">MAY NOT TAKE</text><text y="47" fill="#EEE9DF" font-size="20">Approve itself · invent facts · send externally</text><text y="80" fill="#EEE9DF" font-size="20">Create unapproved tasks · assign client work internally</text><text y="113" fill="#EEE9DF" font-size="20">Silently resolve uncertain owners or relationships</text></g>
+    <g transform="translate(750 527)"><text fill="#7E9DB3" font-size="17" letter-spacing="3">ESCALATE WHEN</text><text y="47" fill="#EEE9DF" font-size="20">Ownership, timing, scope, or identity is unclear</text><text y="80" fill="#EEE9DF" font-size="20">Sources conflict · duplicate work may exist</text><text y="113" fill="#EEE9DF" font-size="20">Permissions fail · task creation is partial</text><text y="156" fill="#A8AAA3" font-size="17">State the issue and required reviewer action</text></g>
+  </g>
+  <rect x="90" y="1092" width="1420" height="52" fill="#C57A52"/>
+  <text x="800" y="1125" text-anchor="middle" fill="#171816" font-family="Arial, sans-serif" font-size="20">Success = evidence-grounded output + correct separation + approved, traceable execution</text>
+</svg>
+

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+  <rect width="1600" height="1200" fill="#171816"/>
+  <rect x="80" y="72" width="1440" height="1056" fill="none" stroke="#575A55"/>
+  <text x="120" y="138" fill="#EEE9DF" font-family="Arial, Helvetica, sans-serif" font-size="26" letter-spacing="5">KEEL STUDIO</text>
+  <text x="1480" y="138" text-anchor="end" fill="#A8AAA3" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="2">PORTFOLIO  /  01</text>
+  <line x1="120" y1="190" x2="1480" y2="190" stroke="#575A55"/>
+  <text x="120" y="420" fill="#EEE9DF" font-family="Georgia, 'Times New Roman', serif" font-size="142">AI Meeting Agent</text>
+  <text x="126" y="505" fill="#C57A52" font-family="Arial, Helvetica, sans-serif" font-size="42">From Conversation to Decisions,</text>
+  <text x="126" y="560" fill="#C57A52" font-family="Arial, Helvetica, sans-serif" font-size="42">Commitments, and Tasks</text>
+  <g transform="translate(120 720)">
+    <rect width="220" height="118" fill="#EEE9DF"/>
+    <text x="28" y="45" fill="#171816" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">CONVERSATION</text>
+    <text x="28" y="80" fill="#575A55" font-family="Arial, Helvetica, sans-serif" font-size="17">source evidence</text>
+    <line x1="220" y1="59" x2="300" y2="59" stroke="#7E9DB3" stroke-width="3"/>
+    <path d="M290 48 L304 59 L290 70" fill="none" stroke="#7E9DB3" stroke-width="3"/>
+    <rect x="304" width="220" height="118" fill="#2B4B5E"/>
+    <text x="332" y="45" fill="#EEE9DF" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">AGENT</text>
+    <text x="332" y="80" fill="#D4DEE4" font-family="Arial, Helvetica, sans-serif" font-size="17">structured draft</text>
+    <line x1="524" y1="59" x2="604" y2="59" stroke="#7E9DB3" stroke-width="3"/>
+    <path d="M594 48 L608 59 L594 70" fill="none" stroke="#7E9DB3" stroke-width="3"/>
+    <rect x="608" width="220" height="118" fill="#EEE9DF"/>
+    <text x="636" y="45" fill="#171816" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">HUMAN REVIEW</text>
+    <text x="636" y="80" fill="#575A55" font-family="Arial, Helvetica, sans-serif" font-size="17">judgment + approval</text>
+    <line x1="828" y1="59" x2="908" y2="59" stroke="#7E9DB3" stroke-width="3"/>
+    <path d="M898 48 L912 59 L898 70" fill="none" stroke="#7E9DB3" stroke-width="3"/>
+    <rect x="912" width="220" height="118" fill="#C57A52"/>
+    <text x="940" y="45" fill="#171816" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="2">EXECUTION</text>
+    <text x="940" y="80" fill="#30231D" font-family="Arial, Helvetica, sans-serif" font-size="17">connected tasks</text>
+  </g>
+  <rect x="120" y="1012" width="318" height="50" rx="25" fill="#EEE9DF"/>
+  <text x="279" y="1044" text-anchor="middle" fill="#171816" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">SANITIZED CLIENT WORKFLOW</text>
+  <text x="1480" y="1044" text-anchor="end" fill="#A8AAA3" font-family="Arial, Helvetica, sans-serif" font-size="19">AI built into the workflow—not beside it.</text>
+</svg>
+
